@@ -1,0 +1,30 @@
+# Local AI working directory (not committed — aiDocs/ IS committed)
+ai/
+
+# Environment files (may contain secrets)
+.env
+.env.local
+.env.*.local
+
+# Docker
+docker-compose.override.yml
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Secrets and credentials
+*.pem
+*.key
+*.cert
+*.p12
+credentials.*
+secrets.*
